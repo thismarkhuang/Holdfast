@@ -6,7 +6,7 @@ Build a town and defend its gates when the undead arrive. Lay out the roads, put
 
 **[Download Holdfast for Mac](https://github.com/thismarkhuang/Holdfast/releases/latest/download/Holdfast-Mac.zip)** · Apple silicon · macOS 12 or later · 160 MB
 
-This is a development playtest. Unzip the download, move **Holdfast 05.10 Clay** to Applications and open it. The build is locally signed and has not been notarized by Apple. macOS may block it on first launch.
+This is a development playtest. Unzip the download, move **Holdfast.app** to Applications and open it. The build is locally signed and has not been notarized by Apple. macOS may block it on first launch.
 
 ![The town square, market and keep behind the outer wall](screenshots/town.jpg)
 
